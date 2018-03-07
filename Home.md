@@ -1,5 +1,2 @@
-Welcome to the Deepbet wiki!
-
-
-Ttesttetst
+Deepbet Wiki
 
